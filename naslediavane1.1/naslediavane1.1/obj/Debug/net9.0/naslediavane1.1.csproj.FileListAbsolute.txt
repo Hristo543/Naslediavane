@@ -1,0 +1,14 @@
+C:\Users\Student\Desktop\hr\naslediavane1.1\naslediavane1.1\bin\Debug\net9.0\naslediavane1.1.exe
+C:\Users\Student\Desktop\hr\naslediavane1.1\naslediavane1.1\bin\Debug\net9.0\naslediavane1.1.deps.json
+C:\Users\Student\Desktop\hr\naslediavane1.1\naslediavane1.1\bin\Debug\net9.0\naslediavane1.1.runtimeconfig.json
+C:\Users\Student\Desktop\hr\naslediavane1.1\naslediavane1.1\bin\Debug\net9.0\naslediavane1.1.dll
+C:\Users\Student\Desktop\hr\naslediavane1.1\naslediavane1.1\bin\Debug\net9.0\naslediavane1.1.pdb
+C:\Users\Student\Desktop\hr\naslediavane1.1\naslediavane1.1\obj\Debug\net9.0\naslediavane1.1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\Desktop\hr\naslediavane1.1\naslediavane1.1\obj\Debug\net9.0\naslediavane1.1.AssemblyInfoInputs.cache
+C:\Users\Student\Desktop\hr\naslediavane1.1\naslediavane1.1\obj\Debug\net9.0\naslediavane1.1.AssemblyInfo.cs
+C:\Users\Student\Desktop\hr\naslediavane1.1\naslediavane1.1\obj\Debug\net9.0\naslediavane1.1.csproj.CoreCompileInputs.cache
+C:\Users\Student\Desktop\hr\naslediavane1.1\naslediavane1.1\obj\Debug\net9.0\naslediavane1.1.dll
+C:\Users\Student\Desktop\hr\naslediavane1.1\naslediavane1.1\obj\Debug\net9.0\refint\naslediavane1.1.dll
+C:\Users\Student\Desktop\hr\naslediavane1.1\naslediavane1.1\obj\Debug\net9.0\naslediavane1.1.pdb
+C:\Users\Student\Desktop\hr\naslediavane1.1\naslediavane1.1\obj\Debug\net9.0\naslediavane1.1.genruntimeconfig.cache
+C:\Users\Student\Desktop\hr\naslediavane1.1\naslediavane1.1\obj\Debug\net9.0\ref\naslediavane1.1.dll
